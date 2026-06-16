@@ -1,0 +1,6 @@
+
+*.css linguist-detectable=false
+*.html linguist-detectable=false
+
+node_modules/** linguist-vendored
+dist/** linguist-vendored
