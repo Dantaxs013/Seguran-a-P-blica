@@ -1,4 +1,4 @@
-# Seguran-a-Publica
+# Seguranca-Publica
 Visão Geral
 Este projeto acadêmico foi desenvolvido com o objetivo de aplicar Inteligência Artificial no mapeamento e análise da Segurança Pública na região da Baixada Santista. A plataforma coleta dados regionais e utiliza algoritmos de IA para processar as informações, oferecendo uma visão clara das manchas criminais e auxiliando na compreensão dos índices de risco através de painéis interativos e mapas.
 
